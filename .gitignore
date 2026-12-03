@@ -1,3 +1,5 @@
 hadoop.env 
 logs/ 
 *.log 
+hasil/
+__pycache__/

@@ -1,0 +1,8 @@
+{
+  "suhu": {"batas": 34.0, "label": "Suhu panas", "satuan": "°C"},
+  "kelembapan": {"batas": 95.0, "label": "Kelembapan sangat tinggi", "satuan": "%"},
+  "kecepatan_angin": {"batas": 30.0, "label": "Angin kencang", "satuan": "km/h"},
+  "pm2_5": {"batas": 55.5, "label": "PM2.5 tinggi", "satuan": "µg/m³"},
+  "pm10": {"batas": 155.0, "label": "PM10 tinggi", "satuan": "µg/m³"},
+  "us_aqi": {"batas": 101.0, "label": "AQI tidak sehat", "satuan": ""}
+}
