@@ -1,0 +1,6 @@
+requests>=2.32,<3
+kafka-python==3.0.13
+hdfs>=2.7.3,<3
+pyspark==4.0.1
+pandas>=2.2,<3
+streamlit>=1.37,<2

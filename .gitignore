@@ -3,3 +3,4 @@ logs/
 *.log 
 hasil/
 __pycache__/
+runtime/
