@@ -158,7 +158,7 @@ def periksa(arsip, jenis):
 
 
 # Membaca arsip data mentah HDFS
-with tarfile.open("audit_laporan.tar.gz", "r:gz") as arsip:
+with tarfile.open("data/audit_laporan.tar.gz", "r:gz") as arsip:
     hasil = [
         periksa(arsip, jenis)
         for jenis in ["cuaca", "udara"]
